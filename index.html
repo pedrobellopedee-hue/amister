@@ -724,7 +724,7 @@
         .brand{ font-size:1.12rem; }
       }
     </style>
-  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2197928387634144');fbq('track','PageView');document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.href.includes('pay.lowify.com.br')){fbq('track','InitiateCheckout');}});</script></head>
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2197928387634144');fbq('track','PageView');document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.href.includes('pay.lowify.com.br')){fbq('track','InitiateCheckout');}});</script><script>window.pixelId="lt_px_297194c49b8d";var a=document.createElement("script");a.setAttribute("async","");a.setAttribute("defer","");a.setAttribute("src","https://lowtrack.com.br/pixel.js");document.head.appendChild(a);document.addEventListener("click",function(e){var a=e.target.closest("a");if(!a||!a.href.includes("pay.lowify.com.br"))return;var u=new URL(a.href),q=new URLSearchParams(location.search);q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString();},true);</script></head>
   <body>
 
     <div class="appbar">
@@ -984,7 +984,7 @@
             <span class="plan-price"><strong>R$ 19,90</strong><span>pagamento único</span></span>
           </button>
           </div>
-          <a class="btn btn-gold" id="pwCta" href="https://pay.lowify.com.br/checkout?product_id=CoXY0e&amp;utm_source=FB&amp;utm_content=C1&amp;src=C1" target="_blank" rel="noopener">Liberar 1 mês por R$ 10,00</a>
+          <a class="btn btn-gold" id="pwCta" href="https://pay.lowify.com.br/checkout?product_id=CoXY0e" target="_blank" rel="noopener">Liberar 1 mês por R$ 10,00</a>
           <ul class="pw-list">
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Todos os filmes completos, sem espera</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Filmes dublados em português, direto no app</li>
@@ -1210,9 +1210,9 @@
       /* Checkouts Lowify por plano, todos pagamento único:
          24 horas / 1 mês / vitalício. */
       var PLANS = {
-        "24h":      { label:"24 horas",  price:"R$ 5,00",  value:5,    checkout:"https://pay.lowify.com.br/checkout?product_id=yHtIe4&utm_source=FB&utm_content=C1&src=C1" },
-        "mes":      { label:"1 mês",     price:"R$ 10,00", value:10,   checkout:"https://pay.lowify.com.br/checkout?product_id=CoXY0e&utm_source=FB&utm_content=C1&src=C1" },
-        "vitalicio":{ label:"vitalício", price:"R$ 19,90", value:19.9, checkout:"https://pay.lowify.com.br/checkout?product_id=3B6I86&utm_source=FB&utm_content=C1&src=C1" }
+        "24h":      { label:"24 horas",  price:"R$ 5,00",  value:5,    checkout:"https://pay.lowify.com.br/checkout?product_id=yHtIe4" },
+        "mes":      { label:"1 mês",     price:"R$ 10,00", value:10,   checkout:"https://pay.lowify.com.br/checkout?product_id=CoXY0e" },
+        "vitalicio":{ label:"vitalício", price:"R$ 19,90", value:19.9, checkout:"https://pay.lowify.com.br/checkout?product_id=3B6I86" }
       };
       /* Link separado do criativo C1: a marcacao vai fixa nos
          enderecos de checkout acima (utm_source=FB,
