@@ -21,19 +21,17 @@
      de chave certo no seu data-cta.
      ======================================================================= */
   var CHECKOUT = {
-    mensal:     'https://app.zuptos.com.br/checkout/ce6f2993b993210b', // R$ 5,99 — home
-    permanente: 'https://app.zuptos.com.br/checkout/349af9a6d6dc7ddf', // R$ 29,90 — home
-    upsell:     'https://app.zuptos.com.br/checkout/ac2de765d53f8c54', // R$ 14,99 — home
+    mensal:     'https://pay.lowify.com.br/checkout.php?product_id=E4bYfy', // R$ 4,99 — home
+    permanente: 'https://pay.lowify.com.br/checkout.php?product_id=M4x5lR', // R$ 29,90 — home
+    upsell:     'https://pay.lowify.com.br/go.php?offer=1ad46a60', // R$ 14,99 — home
 
     'mensal-proxy': 'https://pay.lowify.com.br/checkout.php?product_id=E4bYfy', // R$ 4,99 — /proxy
     'permanente-proxy': 'https://pay.lowify.com.br/checkout.php?product_id=M4x5lR', // oferta permanente — /proxy
     'upsell-proxy': 'https://pay.lowify.com.br/go.php?offer=1ad46a60', // upsell permanente — /proxy
 
-    'mensal-prefect':   'https://app.zuptos.com.br/checkout/c2d3085c0e96a218', // R$ 10,00 — /prefect
 
-    'mensal-combo':     'https://app.zuptos.com.br/checkout/c2d3085c0e96a218', // R$ 7,99 (7 dias) — /combo (link do popup)
-    'permanente-combo': 'https://app.zuptos.com.br/checkout/349af9a6d6dc7ddf', // R$ 29,90 — /combo (card permanente; mesmo checkout da home)
-    'upsell-combo':     'https://app.zuptos.com.br/checkout/ac2de765d53f8c54'  // R$ 14,99 — /combo (botão do popup; mesmo checkout da home)
+    'permanente-combo': 'https://pay.lowify.com.br/checkout.php?product_id=M4x5lR', // R$ 29,90 — /combo (card permanente; mesmo checkout da home)
+    'upsell-combo':     'https://pay.lowify.com.br/go.php?offer=1ad46a60'  // R$ 14,99 — /combo (botão do popup; mesmo checkout da home)
   };
 
   document.querySelectorAll('[data-cta]').forEach(function (el) {
