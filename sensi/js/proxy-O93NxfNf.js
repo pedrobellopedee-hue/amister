@@ -212,14 +212,14 @@ main #COMBO ~ section .pb-banner,.pb-banner{margin:22px auto 34px}
         <li><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"/></svg><span>+ AUXÍLIO DE MIRA PERMANENTE</span></li>
       </ul>
 
-      <!-- Checkout via Kirvano (gateway proprio desta pagina, diferente da home).
+      <!-- Checkout via Lowify (gateway proprio desta pagina, diferente da home).
            data-cta="permanente-proxy" e uma chave separada da "permanente" usada
            em src/legit/page.html — as duas paginas compartilham o mesmo main.js,
            e sem chaves distintas trocar o link aqui trocaria tambem o da home.
            href ja aponta pro checkout; o script so reforça. -->
       <p class="permanente-cta-text" style="text-align:center;font-size:12px;line-height:1.2;white-space:nowrap;margin:3px auto 0;opacity:.9;"><strong>Clique no botão abaixo e garanta já o seu! ↴</strong></p>
 
-      <a class="btn btn--block IC-Geral" href="https://app.zuptos.com.br/checkout/349af9a6d6dc7ddf" data-cta="permanente-proxy">SIM, QUERO O PERMANENTE</a>
+      <a class="btn btn--block IC-Geral" href="https://pay.lowify.com.br/checkout.php?product_id=M4x5lR" data-cta="permanente-proxy">SIM, QUERO O PERMANENTE</a>
 
     </div>
     </div>
@@ -350,10 +350,10 @@ main #COMBO ~ section .pb-banner,.pb-banner{margin:22px auto 34px}
       </ul>
     </div>
 
-    <!-- Checkout via Kirvano. Chaves "-proxy" pelo mesmo motivo do card acima:
+    <!-- Checkout via Lowify. Chaves "-proxy" pelo mesmo motivo do card acima:
          nao pisar nos data-cta "upsell"/"mensal" que a home usa. -->
-    <a class="btn btn--block IC-Geral" href="https://app.zuptos.com.br/checkout/ac2de765d53f8c54" data-cta="upsell-proxy">QUERO O PERMANENTE POR R$14,99</a>
-    <a class="upsell__decline IC-Geral" href="https://app.zuptos.com.br/checkout/ce6f2993b993210b" data-cta="mensal-proxy">Quero só o Painel Mensal por R$4,99</a>
+    <a class="btn btn--block IC-Geral" href="https://pay.lowify.com.br/go.php?offer=1ad46a60" data-cta="upsell-proxy">QUERO O PERMANENTE POR R$14,99</a>
+    <a class="upsell__decline IC-Geral" href="https://pay.lowify.com.br/checkout.php?product_id=E4bYfy" data-cta="mensal-proxy">Quero só o Painel Mensal por R$4,99</a>
   </div>
 </div>
 
