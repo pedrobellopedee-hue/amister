@@ -1,0 +1,2936 @@
+{
+  "site": {
+    "name": "Drama Flix",
+    "tagline": "Doramas, novelinhas e romances para maratonar.",
+    "previewSeconds": 90,
+    "tracking": {
+      "enabled": true,
+      "metaPixelId": "2197928387634144",
+      "lowTrackPixelId": "lt_px_297194c49b8d",
+      "allowedHosts": [
+        "dramascomflix.online",
+        "www.dramascomflix.online"
+      ],
+      "purchase": "server-side Lowify/LowTrack"
+    },
+    "playerOrigin": "https://mgeb.space",
+    "highlights": [
+      "marido-bilionario",
+      "sorriso-real",
+      "rainha-das-lagrimas",
+      "beijo-explosivo",
+      "os-lucros-do-amor"
+    ],
+    "freeEpisodes": 3
+  },
+  "plans": [
+    {
+      "id": "24h",
+      "name": "24 horas",
+      "price": "R$ 5,00",
+      "anchor": "Para assistir hoje",
+      "period": "pagamento único",
+      "checkout": "https://pay.lowify.com.br/checkout?product_id=yHtIe4",
+      "features": [
+        "Doramas e novelinhas do catálogo",
+        "Acesso por 24 horas"
+      ],
+      "perDay": "R$ 5 por 24 horas"
+    },
+    {
+      "id": "30d",
+      "name": "1 mês",
+      "price": "R$ 10,00",
+      "anchor": "Cerca de R$ 0,33 por dia",
+      "period": "pagamento único",
+      "featured": true,
+      "checkout": "https://pay.lowify.com.br/checkout?product_id=CoXY0e",
+      "features": [
+        "Doramas e novelinhas do catálogo",
+        "Acesso por 30 dias"
+      ],
+      "perDay": "30 dias para maratonar sem pressa"
+    },
+    {
+      "id": "life",
+      "name": "Vitalício",
+      "price": "R$ 19,90",
+      "anchor": "Menos que dois meses avulsos",
+      "period": "pagamento único",
+      "checkout": "https://pay.lowify.com.br/checkout?product_id=3B6I86",
+      "features": [
+        "Doramas e novelinhas do catálogo",
+        "Acesso vitalício"
+      ],
+      "perDay": "pague uma vez, sem mensalidade"
+    }
+  ],
+  "titles": [
+    {
+      "id": "rainha-das-lagrimas",
+      "tmdbId": 215720,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Rainha das Lágrimas",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama",
+        "Melodrama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Casamentos",
+        "Drama",
+        "Bilionários",
+        "Comédia"
+      ],
+      "synopsis": "Ela comanda um império. Ele quer o divórcio. Uma notícia inesperada dá a esse casal uma última chance de se apaixonar.",
+      "poster": "assets/img/capas/tv215720.webp",
+      "origin": "Coreia do Sul",
+      "alias": "Queen of Tears",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "banner": "assets/img/banners/215720.webp",
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "secretaria-kim",
+      "tmdbId": 79434,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Que Houve com a Secretária Kim?",
+      "year": 2018,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Poder",
+        "Comédia"
+      ],
+      "synopsis": "Depois de nove anos, a secretária perfeita pede demissão. O chefe, que se acha irresistível, tem uma ideia para fazê-la ficar.",
+      "poster": "assets/img/capas/tv79434.webp",
+      "origin": "Coreia do Sul",
+      "alias": "What’s Wrong with Secretary Kim",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "beleza-verdadeira",
+      "tmdbId": 112888,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Beleza Verdadeira",
+      "year": 2020,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Na escola nova, a maquiagem muda a vida de Ju-kyung. Até que alguém a reconhece de cara limpa.",
+      "poster": "assets/img/capas/tv112888.webp",
+      "origin": "Coreia do Sul",
+      "alias": "True Beauty",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "beijo-explosivo",
+      "tmdbId": 281013,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Beijo Explosivo",
+      "year": 2025,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Romance proibido",
+        "Lançamentos"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Poder",
+        "Comédia"
+      ],
+      "synopsis": "Depois de um beijo inesquecível, ela reencontra aquele homem no trabalho. Agora ele é seu chefe e acha que ela é casada.",
+      "poster": "assets/img/capas/tv281013.webp",
+      "origin": "Coreia do Sul",
+      "alias": "Dynamite Kiss",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "banner": "assets/img/banners/281013.webp",
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "marido-bilionario",
+      "title": "A Vida Secreta do Meu Marido Bilionário",
+      "category": "Bilionários",
+      "duration": "1h 24min",
+      "durationMin": 84,
+      "sourceUrl": "https://cdn.litevideo.net/video_be30b213aa21f76b2bab40bc9604436e.mp4",
+      "embedUrl": "https://app.litevideo.net/embed/029889b0-8de3-4cc7-ab62-a5caebb24736",
+      "hook": "Um casamento por contrato. Um marido que esconde uma fortuna. E um amor que não estava nos planos.",
+      "synopsis": "Ela aceitou um casamento por contrato com um homem comum. Só não sabia que o marido escondia uma fortuna.",
+      "tags": [
+        "Contrato",
+        "Bilionário",
+        "Segredo"
+      ],
+      "format": "Dublado",
+      "poster": "assets/img/poster-marido-bilionario.webp",
+      "posterSmall": "assets/img/poster-marido-bilionario-240.webp",
+      "kind": "Novelinhas",
+      "themes": [
+        "Novelinhas",
+        "Romance",
+        "Drama",
+        "CEO & Bilionários",
+        "Casamento por contrato"
+      ],
+      "provider": "LiteVideo",
+      "genres": [
+        "Romance",
+        "Microdrama"
+      ],
+      "reviewed": true,
+      "layout": "portrait",
+      "banner": "assets/img/poster-marido-bilionario.webp"
+    },
+    {
+      "id": "como-conquistar-um-coroa",
+      "title": "Como Conquistar um Coroa",
+      "category": "Romance",
+      "duration": "2h 07min",
+      "durationMin": 127,
+      "sourceUrl": "https://cdn.litevideo.net/video_3e82adc99661a588970db9c2bc62ce79.mp4",
+      "embedUrl": "https://app.litevideo.net/embed/1e672938-6bc8-415f-9261-383cf6132a13",
+      "hook": "Ela se apaixonou pelo coroa mais poderoso da cidade.",
+      "synopsis": "Ela jurava que jamais cairia nos encantos de um homem mais velho. Ele, o coroa mais poderoso e temido da cidade, nunca se apaixonou por ninguém. Quando os dois se encontram, começa um jogo de provocação, desejo e poder que nenhum dos dois consegue controlar.",
+      "tags": [
+        "Romance",
+        "Poder",
+        "Provocação"
+      ],
+      "format": "Dublado",
+      "poster": "assets/img/poster-como-conquistar-um-coroa.webp",
+      "posterSmall": "assets/img/poster-como-conquistar-um-coroa-240.webp",
+      "kind": "Novelinhas",
+      "themes": [
+        "Novelinhas",
+        "Romance",
+        "Drama",
+        "Romance proibido"
+      ],
+      "provider": "LiteVideo",
+      "genres": [
+        "Romance",
+        "Microdrama"
+      ],
+      "reviewed": true,
+      "layout": "portrait"
+    },
+    {
+      "id": "ceu-se-render",
+      "title": "Meu Marido Fez o Céu se Render",
+      "category": "Romance",
+      "duration": "1h 18min",
+      "durationMin": 78,
+      "sourceUrl": "https://cdn.litevideo.net/video_b73e31415bb5dedc8e4d809ce6c8a141.mp4",
+      "embedUrl": "https://app.litevideo.net/embed/eddc4457-ae1e-4962-aa05-3e65356ff35a",
+      "hook": "Um amor tão forte que fez até o céu se render.",
+      "synopsis": "Um marido disposto a enfrentar tudo por amor, numa história em que até o céu se rende. Filme completo em um único vídeo, dublado em português.",
+      "tags": [
+        "Romance",
+        "Casamento",
+        "Superação"
+      ],
+      "format": "Dublado",
+      "poster": "assets/img/poster-ceu-se-render.webp",
+      "posterSmall": "assets/img/poster-ceu-se-render-240.webp",
+      "kind": "Novelinhas",
+      "themes": [
+        "Novelinhas",
+        "Romance",
+        "Drama"
+      ],
+      "provider": "LiteVideo",
+      "genres": [
+        "Romance",
+        "Microdrama"
+      ],
+      "reviewed": true,
+      "layout": "portrait"
+    },
+    {
+      "id": "fazendeiro-pai-solteiro",
+      "title": "Seduzida pelo Fazendeiro Pai Solteiro",
+      "category": "Romance",
+      "duration": "1h 47min",
+      "durationMin": 107,
+      "sourceUrl": "https://cdn.litevideo.net/video_04b3ab1c739c7b063ac305abce1430c5.mp4",
+      "embedUrl": "https://app.litevideo.net/embed/71d8f973-45f8-49be-9beb-5e7d2eae8562",
+      "hook": "Ele é fazendeiro, pai solteiro... e ela não resistiu.",
+      "synopsis": "Ele só queria cuidar da filha e da fazenda... até ela chegar e virar a vida dele de cabeça pra baixo. História completa em um único vídeo, dublada em português.",
+      "tags": [
+        "Fazenda",
+        "Pai solteiro",
+        "Romance"
+      ],
+      "format": "Dublado",
+      "poster": "assets/img/poster-fazendeiro-pai-solteiro.webp",
+      "posterSmall": "assets/img/poster-fazendeiro-pai-solteiro-240.webp",
+      "kind": "Novelinhas",
+      "themes": [
+        "Novelinhas",
+        "Romance",
+        "Drama"
+      ],
+      "provider": "LiteVideo",
+      "genres": [
+        "Romance",
+        "Microdrama"
+      ],
+      "reviewed": true,
+      "layout": "portrait"
+    },
+    {
+      "id": "amor-no-contrato",
+      "tmdbId": 201146,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Amor no Contrato",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Casamento por contrato"
+      ],
+      "tags": [
+        "Romance",
+        "Casamentos",
+        "Drama",
+        "Contrato",
+        "Comédia"
+      ],
+      "synopsis": "Ela ganha a vida como esposa de aluguel. Dois clientes, em dias alternados, começam a mexer com o coração dela.",
+      "poster": "assets/img/capas/tv201146.webp",
+      "origin": "Coreia do Sul",
+      "alias": "Love in Contract",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "os-lucros-do-amor",
+      "tmdbId": 229480,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Os Lucros do Amor",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Casamento por contrato"
+      ],
+      "tags": [
+        "Romance",
+        "Casamentos",
+        "Drama",
+        "Contrato",
+        "Comédia"
+      ],
+      "synopsis": "Para não perder uma promoção, ela precisa de um marido de mentira. O atendente da loja de conveniência aceita o papel.",
+      "poster": "assets/img/capas/tv229480.webp",
+      "origin": "Coreia do Sul",
+      "alias": "No Gain No Love",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "banner": "assets/img/banners/229480.webp",
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-241454",
+      "tmdbId": 241454,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Amor Mora ao Lado",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "De volta ao bairro onde cresceu, uma jovem reencontra o amigo de infância que sabe demais sobre o passado dela.",
+      "poster": "assets/img/capas/tv241454.webp",
+      "origin": "Coreia do Sul",
+      "alias": "Love Next Door",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "sorriso-real",
+      "tmdbId": 198004,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Sorriso Real",
+      "year": 2023,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Bilionários",
+        "Comédia"
+      ],
+      "synopsis": "Ele é herdeiro de um hotel de luxo e detesta sorrisos falsos. Ela tem o único sorriso que ele não consegue esquecer.",
+      "poster": "assets/img/capas/tv198004.webp",
+      "origin": "Coreia do Sul",
+      "alias": "King the Land",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "banner": "assets/img/banners/198004.webp",
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "oficial-lee",
+      "tmdbId": 340553,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Curioso Coração do Oficial Lee",
+      "year": 2026,
+      "kind": "Novelinhas",
+      "themes": [
+        "Doramas",
+        "Novelinhas",
+        "Romance",
+        "Drama",
+        "Lançamentos"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Um oficial esconde uma condição cardíaca. A enfermeira que descobre seu segredo percebe que o pulso dele acelera sempre que ela se aproxima.",
+      "poster": "assets/img/capas/tv340553.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Família"
+      ],
+      "reviewed": true,
+      "layout": "portrait"
+    },
+    {
+      "id": "tv-296140",
+      "tmdbId": 296140,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Meu Idol é Meu Chefe",
+      "year": 2026,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Lançamentos"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "No primeiro dia de trabalho, uma fã descobre que seu ídolo é um dos donos da empresa. Como manter a pose de profissional?",
+      "poster": "assets/img/capas/tv296140.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "movie-851644",
+      "tmdbId": 851644,
+      "mediaType": "movie",
+      "provider": "MegaEmbed",
+      "title": "Garota do Século 20",
+      "year": 2022,
+      "kind": "Filmes",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Filmes",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Em 1999, uma adolescente promete descobrir tudo sobre o garoto de quem a amiga gosta. Então surge sua própria paixão.",
+      "poster": "assets/img/capas/movie851644.webp",
+      "origin": "Coreia do Sul",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-133775",
+      "tmdbId": 133775,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Match VIP",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama",
+        "Vingança amorosa"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Vingança",
+        "Drama",
+        "Poder"
+      ],
+      "synopsis": "Numa agência de encontros para a elite, uma viúva vê a chance de se vingar da mulher que destruiu sua família.",
+      "poster": "assets/img/capas/tv133775.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-138251",
+      "tmdbId": 138251,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Véspera",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama",
+        "Romance proibido",
+        "Melodrama",
+        "Vingança amorosa"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Vingança",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Um divórcio abala uma das famílias mais poderosas da Coreia. Por trás do escândalo existe um plano de vingança.",
+      "poster": "assets/img/capas/tv138251.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-230198",
+      "tmdbId": 230198,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Casamento Impossível",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama",
+        "Casamento por contrato"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Casamentos",
+        "Drama",
+        "Poder",
+        "Contrato",
+        "Comédia"
+      ],
+      "synopsis": "Uma atriz aceita fingir que vai se casar com o melhor amigo. O irmão dele fará de tudo para impedir a união.",
+      "poster": "assets/img/capas/tv230198.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-63767",
+      "tmdbId": 63767,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Ela Era Bonita",
+      "year": 2015,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Ao reencontrar a paixão de infância, uma jovem pede à amiga que se passe por ela. Logo depois, descobre que ele é seu novo chefe.",
+      "poster": "assets/img/capas/tv63767.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-67272",
+      "tmdbId": 67272,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Rei das Compras Louis",
+      "year": 2016,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Um herdeiro que perdeu a memória precisa aprender a viver sem luxo. Uma garota recém-chegada à cidade se torna seu porto seguro.",
+      "poster": "assets/img/capas/tv67272.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-197067",
+      "tmdbId": 197067,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Uma Advogada Extraordinária",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Woo Young-woo começa a carreira em um grande escritório de advocacia. Enquanto resolve casos difíceis, vive seu primeiro amor.",
+      "poster": "assets/img/capas/tv197067.webp",
+      "origin": "Coreia do Sul",
+      "alias": "Extraordinary Attorney Woo",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-89604",
+      "tmdbId": 89604,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Uma Noite de Primavera",
+      "year": 2019,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Um encontro casual entre uma bibliotecária e um farmacêutico faz os dois repensarem o futuro que tinham planejado.",
+      "poster": "assets/img/capas/tv89604.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-219651",
+      "tmdbId": 219651,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "De Volta às Raízes",
+      "year": 2023,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Uma fotógrafa volta à ilha natal depois de um escândalo. O primeiro amor ainda mora logo ali.",
+      "poster": "assets/img/capas/tv219651.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-222233",
+      "tmdbId": 222233,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Médicos em Colapso",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Dois médicos que disputavam o primeiro lugar na escola se reencontram quando as carreiras de ambos entram em crise.",
+      "poster": "assets/img/capas/tv222233.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-285770",
+      "tmdbId": 285770,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Desprazer em Te Conhecer",
+      "year": 2025,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Lançamentos"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Uma repórter de política é transferida para o entretenimento. Seu caminho cruza o de um astro cansado de interpretar detetives.",
+      "poster": "assets/img/capas/tv285770.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-96164",
+      "tmdbId": 96164,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Mundo dos Casados",
+      "year": 2020,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Romance proibido",
+        "Melodrama",
+        "Vingança amorosa"
+      ],
+      "tags": [
+        "Romance",
+        "Vingança",
+        "Casamentos",
+        "Drama"
+      ],
+      "synopsis": "Uma pista inesperada abala o casamento aparentemente perfeito de uma médica e expõe uma traição que ela jamais imaginou.",
+      "poster": "assets/img/capas/tv96164.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-85220",
+      "tmdbId": 85220,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Romance Is a Bonus Book",
+      "year": 2019,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Em busca de um recomeço, uma redatora consegue trabalho na editora onde o amigo de infância é um dos chefes.",
+      "poster": "assets/img/capas/tv85220.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-113710",
+      "tmdbId": 113710,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Apaixonados na Cidade",
+      "year": 2020,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Um arquiteto procura a mulher que conheceu na praia. De volta a Seul, ela esconde o nome que usou durante o verão.",
+      "poster": "assets/img/capas/tv113710.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-287011",
+      "tmdbId": 287011,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Amor Não Está Esgotado",
+      "year": 2026,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Lançamentos"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Para salvar seu programa de vendas, uma apresentadora vai ao campo e encontra um fazendeiro cheio de segredos.",
+      "poster": "assets/img/capas/tv287011.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-214997",
+      "tmdbId": 214997,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Dra. Cha",
+      "year": 2023,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Após anos dedicados à família, uma médica volta ao hospital como residente e descobre que o marido leva uma vida dupla.",
+      "poster": "assets/img/capas/tv214997.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-71748",
+      "tmdbId": 71748,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Rainha por Sete Dias",
+      "year": 2017,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Romance proibido",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Entre dois irmãos que disputam o trono, uma jovem se torna rainha por apenas sete dias.",
+      "poster": "assets/img/capas/tv71748.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-243964",
+      "tmdbId": 243964,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Um Amor de Cinema",
+      "year": 2025,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Lançamentos"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Uma cineasta e um crítico se reencontram anos depois de uma separação mal explicada. Será que ainda há espaço para os dois?",
+      "poster": "assets/img/capas/tv243964.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-126035",
+      "tmdbId": 126035,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Apesar de Tudo, Amor",
+      "year": 2021,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Ela deixou de acreditar no amor. Ele evita compromissos. A química entre os dois torna qualquer promessa difícil de cumprir.",
+      "poster": "assets/img/capas/tv126035.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-258707",
+      "tmdbId": 258707,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Amor Volta para Casa",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Depois de anos longe de casa, um pai enriquece e reaparece como dono do prédio onde mora a ex-mulher.",
+      "poster": "assets/img/capas/tv258707.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "genres": [
+        "Família",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-210586",
+      "tmdbId": 210586,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Fiel ao Amor",
+      "year": 2023,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Uma especialista em relacionamentos perde o controle da própria vida amorosa ao trabalhar com um editor cético.",
+      "poster": "assets/img/capas/tv210586.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-211746",
+      "tmdbId": 211746,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Investimento de Risco",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Romance proibido",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "synopsis": "Quatro colegas de banco descobrem quanto o dinheiro, a ambição e a posição social pesam na hora de amar.",
+      "poster": "assets/img/capas/tv211746.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-87527",
+      "tmdbId": 87527,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Primeira Vez Amor",
+      "year": 2019,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Quando os amigos se mudam para sua casa, um universitário se vê dividido entre a amizade de infância e o primeiro amor.",
+      "poster": "assets/img/capas/tv87527.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-135155",
+      "tmdbId": 135155,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "The Fabulous",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Quatro amigos tentam conquistar seu espaço na moda em Seul, entre jornadas intermináveis e romances mal resolvidos.",
+      "poster": "assets/img/capas/tv135155.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-240622",
+      "tmdbId": 240622,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Escrito no DNA",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Uma pesquisadora tenta encontrar o par perfeito com a ajuda da genética. Seu coração parece discordar dos resultados.",
+      "poster": "assets/img/capas/tv240622.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-230777",
+      "tmdbId": 230777,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "The Trunk",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Casamento por contrato",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Casamentos",
+        "Drama",
+        "Contrato",
+        "Casamento por contrato"
+      ],
+      "synopsis": "Uma mala encontrada na água expõe os segredos de uma agência que oferece casamentos por prazo determinado.",
+      "poster": "assets/img/capas/tv230777.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Mistério"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-242503",
+      "tmdbId": 242503,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "A Bela e o Sr. Romântico",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Uma atriz em crise e um produtor com quem ela divide um passado precisam trabalhar juntos em um drama romântico.",
+      "poster": "assets/img/capas/tv242503.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Família"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-82462",
+      "tmdbId": 82462,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "A Terceira Vez é a Certa",
+      "year": 2018,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Duas pessoas muito diferentes se encontram em três fases da vida. A cada reencontro, surge uma nova chance de fazer dar certo.",
+      "poster": "assets/img/capas/tv82462.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-72707",
+      "tmdbId": 72707,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Minha Vida de Ouro",
+      "year": 2017,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "Drama",
+        "Melodrama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Uma jovem cansada de empregos temporários ganha a chance de entrar para uma família rica. A troca de vida cobra seu preço.",
+      "poster": "assets/img/capas/tv72707.webp",
+      "origin": "Coreia do Sul",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Família"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-134331",
+      "tmdbId": 134331,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Isqueiro e o Vestido da Princesa",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Uma universitária e um programador rebelde transformam rivalidade em paixão. Anos depois, terão de decidir se ainda podem confiar um no outro.",
+      "poster": "assets/img/capas/tv134331.webp",
+      "origin": "China",
+      "alias": "Lighter and Princess",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-299952",
+      "tmdbId": 299952,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "The Early Spring",
+      "year": 2026,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Romance proibido",
+        "Lançamentos"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "synopsis": "Uma recém-contratada e seu chefe tentam conciliar a pressão do trabalho com um namoro que ninguém na empresa pode descobrir.",
+      "poster": "assets/img/capas/tv299952.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-236033",
+      "tmdbId": 236033,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Duplo",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Melodrama",
+        "Vingança amorosa"
+      ],
+      "tags": [
+        "Romance",
+        "Vingança",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Traída e deixada para morrer, uma mulher assume outra identidade para voltar à capital e buscar justiça.",
+      "poster": "assets/img/capas/tv236033.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Mistério",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-98830",
+      "tmdbId": 98830,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Find Yourself",
+      "year": 2020,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Poder"
+      ],
+      "synopsis": "Uma executiva se divide entre um romance com um homem mais jovem e a segurança oferecida por um empresário experiente.",
+      "poster": "assets/img/capas/tv98830.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-247453",
+      "tmdbId": 247453,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Todo Mundo Me Ama",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "Rejeitada por um colega, ela encontra conforto em uma amizade virtual. Ele ainda não sabe com quem joga todas as noites.",
+      "poster": "assets/img/capas/tv247453.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-122206",
+      "tmdbId": 122206,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Entre a Razão e a Emoção",
+      "year": 2021,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "CEO & Bilionários",
+        "Romance",
+        "No escritório",
+        "Drama"
+      ],
+      "tags": [
+        "CEOs e herdeiros",
+        "Romance",
+        "No escritório",
+        "Drama",
+        "Poder"
+      ],
+      "synopsis": "Em meio a disputas no escritório, uma executiva precisa entender o que sente pelo assistente e pelo chefe.",
+      "poster": "assets/img/capas/tv122206.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-95100",
+      "tmdbId": 95100,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Uma Coisinha Chamada Primeiro Amor",
+      "year": 2019,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "synopsis": "A paixão pelo garoto popular da escola encoraja uma estudante tímida a descobrir o que quer para a própria vida.",
+      "poster": "assets/img/capas/tv95100.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-197107",
+      "tmdbId": 197107,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "O Sabor do Destino",
+      "year": 2022,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Para se tornar a melhor cozinheira do império, uma jovem aceita trabalhar no palácio. O príncipe se encanta por muito mais que seus pratos.",
+      "poster": "assets/img/capas/tv197107.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-289116",
+      "tmdbId": 289116,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "A Namorada Genial",
+      "year": 2026,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Lançamentos"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Uma jovem brilhante e o amigo de infância descobrem como o amor se transforma da faculdade até o casamento.",
+      "poster": "assets/img/capas/tv289116.webp",
+      "origin": "China",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-249054",
+      "tmdbId": 249054,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Românticos Anônimos",
+      "year": 2025,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "CEO & Bilionários",
+        "No escritório",
+        "Lançamentos"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Uma confeiteira evita contato visual. Um herdeiro não suporta ser tocado. Entre chocolates, eles encontram uma forma de se aproximar.",
+      "poster": "assets/img/capas/tv249054.webp",
+      "origin": "Japão",
+      "alias": "Romantics Anonymous",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-97948",
+      "tmdbId": 97948,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Um Caso de Amor Incurável",
+      "year": 2020,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "No escritório"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Nanase se torna enfermeira para reencontrar o médico por quem se apaixonou. O homem que a recebe no hospital é bem diferente do que ela lembrava.",
+      "poster": "assets/img/capas/tv97948.webp",
+      "origin": "Japão",
+      "alias": "An Incurable Case of Love",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-4319",
+      "tmdbId": 4319,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Geração do Amor",
+      "year": 1997,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "No escritório"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Transferido para o setor de vendas, um publicitário descobre que sua nova colega já o conhece de um encontro nada convencional.",
+      "poster": "assets/img/capas/tv4319.webp",
+      "origin": "Japão",
+      "alias": "Love Generation",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "tv-257221",
+      "tmdbId": 257221,
+      "mediaType": "tv",
+      "provider": "MegaEmbed",
+      "title": "Escola dos Romances Proibidos",
+      "year": 2024,
+      "kind": "Séries",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Romance proibido"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Numa escola que expulsa quem namora, uma aluna ganha dinheiro ajudando casais a esconder o romance. Até que ela mesma se apaixona.",
+      "poster": "assets/img/capas/tv257221.webp",
+      "origin": "Japão",
+      "alias": "Chastity High",
+      "seasons": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "movie-890322",
+      "tmdbId": 890322,
+      "mediaType": "movie",
+      "provider": "MegaEmbed",
+      "title": "Como Pétalas que Caem",
+      "year": 2022,
+      "kind": "Filmes",
+      "themes": [
+        "Doramas",
+        "Romance",
+        "Drama",
+        "Filmes",
+        "Melodrama"
+      ],
+      "tags": [
+        "Romance",
+        "Drama"
+      ],
+      "synopsis": "Ele sonha em fotografar. Ela corta o cabelo dele por acaso. Uma notícia inesperada muda o tempo que os dois achavam ter juntos.",
+      "poster": "assets/img/capas/movie890322.webp",
+      "origin": "Japão",
+      "alias": "Love Like the Falling Petals",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "reviewed": true
+    }
+  ],
+  "availability": {
+    "movie": [
+      851644,
+      890322
+    ],
+    "tv": [
+      215720,
+      79434,
+      112888,
+      281013,
+      201146,
+      229480,
+      241454,
+      198004,
+      340553,
+      296140,
+      133775,
+      138251,
+      230198,
+      63767,
+      67272,
+      197067,
+      89604,
+      219651,
+      222233,
+      285770,
+      96164,
+      85220,
+      113710,
+      287011,
+      214997,
+      71748,
+      243964,
+      126035,
+      258707,
+      210586,
+      211746,
+      87527,
+      135155,
+      240622,
+      230777,
+      242503,
+      82462,
+      72707,
+      134331,
+      299952,
+      236033,
+      98830,
+      247453,
+      122206,
+      95100,
+      197107,
+      289116,
+      249054,
+      97948,
+      4319,
+      257221
+    ]
+  }
+}

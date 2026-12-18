@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Drama Flix — Doramas, novelinhas e romances</title>
+<meta name="theme-color" content="#0e0c14">
+<meta name="description" content="Encontre seu próximo dorama, um romance com o CEO ou uma novelinha cheia de reviravoltas. Assista aos 3 primeiros episódios grátis no Drama Flix.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://dramascomflix.online/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Drama Flix">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://dramascomflix.online/">
+<meta property="og:title" content="Drama Flix — Doramas, novelinhas e romances">
+<meta property="og:description" content="Comece com 3 episódios grátis. Planos a partir de R$ 5 no Pix.">
+<meta property="og:image" content="https://dramascomflix.online/assets/img/poster-marido-bilionario.webp">
+<meta property="og:image:alt" content="A Vida Secreta do Meu Marido Bilionário no Drama Flix">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Drama Flix">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/img/poster-marido-bilionario.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/app.css">
+<script defer src="assets/js/catalog.js"></script>
+<script defer src="assets/js/app.js"></script>
+</head>
+<body data-view="inicio">
+<a href="#conteudo" class="skip">Pular para o conteúdo</a>
+<header id="header">
+ <div class="wrap header-inner">
+  <a class="brand" href="#/inicio" aria-label="Drama Flix, início"><img src="assets/img/logo.svg" width="38" height="38" alt=""><span>Drama<b>Flix</b></span></a>
+  <nav class="main-nav" aria-label="Principal">
+   <a href="#/inicio" data-nav="inicio">Início</a>
+   <a href="#/explorar" data-nav="explorar">Explorar</a>
+   <a href="#/lista" data-nav="lista">Minha lista <span id="count"></span></a>
+  </nav>
+  <div class="tools">
+   <button class="search-btn" data-search aria-label="Buscar histórias" aria-haspopup="dialog"><i data-icon="search"></i><span>Buscar</span></button>
+   <a href="#/planos" data-nav="planos" class="premium"><i data-icon="crown"></i>Ver planos</a>
+  </div>
+ </div>
+</header>
+<main id="conteudo" tabindex="-1">
+ <div data-panel="inicio">
+  <section class="hero" aria-label="Destaques" aria-roledescription="carrossel">
+   <div id="heroImg" aria-hidden="true"><img src="assets/img/poster-marido-bilionario.webp" fetchpriority="high" alt=""></div>
+   <div class="wrap feature">
+    <div id="heroContent" aria-live="polite"><div class="loading-lines" aria-hidden="true"><span></span><span></span><span></span></div></div>
+    <div class="hero-nav">
+     <div id="dots" aria-label="Escolher destaque"></div>
+     <div class="arrows"><button data-slide="-1" class="circle" aria-label="Destaque anterior"><i data-icon="left"></i></button><button data-slide="1" class="circle" aria-label="Próximo destaque"><i data-icon="right"></i></button></div>
+    </div>
+   </div>
+  </section>
+  <div class="wrap">
+   <nav id="quick" class="chips" aria-label="Filtrar início por tema"></nav>
+   <div id="rows"><div class="skeleton" role="status" aria-label="Carregando catálogo"><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+   <aside class="offer">
+    <div><p class="eyebrow"><i data-icon="crown"></i> Drama Flix</p><h2>Já escolheu o que assistir?</h2>
+    <p>Assista aos primeiros episódios sem cadastro. Continue a partir de R$ 5 no Pix.</p></div>
+    <a class="btn primary" href="#/planos">Conhecer planos <i data-icon="right"></i></a>
+   </aside>
+  </div>
+ </div>
+ <section data-panel="explorar" class="wrap page" hidden>
+  <h1>Explorar</h1>
+  <div class="filters">
+   <label class="field"><i data-icon="search"></i><input id="query" type="search" placeholder="Buscar por título, tema ou país" aria-label="Buscar no catálogo"></label>
+   <select id="type" aria-label="Formato"><option value="">Todos os formatos</option></select>
+   <select id="sort" aria-label="Ordenação"><option value="">Seleção Drama Flix</option><option value="az">Título de A a Z</option><option value="year">Mais recentes</option><option value="short">Menos episódios</option></select>
+  </div>
+  <nav id="filters" class="chips" aria-label="Filtrar por tema"></nav>
+  <div class="bar"><span id="result" role="status"></span><button id="clear" class="link" hidden>Limpar filtros</button></div>
+  <div id="grid" class="grid"></div>
+  <button class="btn glass center-btn" id="more" hidden>Carregar mais</button>
+ </section>
+ <section data-panel="lista" class="wrap page" hidden>
+  <h1>Minha lista</h1>
+  <p class="muted">Suas histórias ficam salvas neste aparelho.</p>
+  <div id="history"></div>
+  <h2 class="subhead">Para assistir depois</h2>
+  <div class="grid" id="myList"></div>
+ </section>
+ <section data-panel="planos" class="wrap page plans-page" hidden>
+  <div class="heading"><p class="eyebrow"><i data-icon="crown"></i> Planos Drama Flix</p>
+   <h1>Quanto tempo você quer assistir?</h1><p class="muted">Pague uma vez no Pix. Sem renovação automática.</p></div>
+  <div id="plans"></div>
+  <p class="notice">Confira o plano e o valor na Lowify antes de confirmar o Pix. Após o pagamento, siga as instruções de acesso e guarde o e-mail da compra.</p>
+  <section class="faq"><h2>Dúvidas frequentes</h2>
+   <details><summary>O que está incluído?</summary><p id="included"></p></details>
+   <details><summary>O que posso ver de graça?</summary><p><span id="freeInfo"></span> Filmes e novelinhas em vídeo único têm até 90 segundos de prévia. Nos vídeos únicos externos, o tempo começa ao carregar o player.</p></details>
+   <details><summary>Posso assistir no celular?</summary><p>Sim. Abra o app no navegador com acesso à internet. O player externo pode exibir anúncios e as opções de áudio variam por episódio.</p></details>
+   <details><summary>Preciso renovar o plano?</summary><p>Não há cobrança automática. Os acessos de 24 horas e de 30 dias vencem ao fim do período escolhido. O plano vitalício é pago uma vez.</p></details>
+   <details><summary>Onde encontro meu acesso?</summary><p>Siga as instruções da Lowify depois da confirmação e confira seu e-mail, inclusive a pasta de spam. Em caso de dúvida, use o contato de suporte informado na compra.</p></details>
+  </section>
+ </section>
+ <div id="error" role="alert" hidden><h2>Não foi possível abrir o catálogo.</h2><p>Confira sua conexão e tente novamente.</p><button class="btn primary" id="retry">Tentar de novo</button></div>
+</main>
+<footer class="wrap"><span>© 2026 Drama Flix</span><a href="#/explorar">Explorar</a><a href="#/lista">Minha lista</a><a href="#/planos">Planos</a><small>Dados e imagens de catálogo do TMDB. O Drama Flix não é endossado nem certificado pelo TMDB.</small></footer>
+<nav class="mobile" aria-label="Navegação móvel">
+ <a href="#/inicio" data-nav="inicio"><i data-icon="home"></i>Início</a>
+ <a href="#/explorar" data-nav="explorar"><i data-icon="grid"></i>Explorar</a>
+ <a href="#/lista" data-nav="lista"><i data-icon="heart"></i>Minha lista</a>
+ <a href="#/planos" data-nav="planos"><i data-icon="crown"></i>Planos</a>
+</nav>
+<dialog id="finder" aria-label="Buscar histórias">
+ <div class="finder-top"><label class="field"><i data-icon="search"></i><input type="search" id="search" autocomplete="off" placeholder="Buscar histórias" aria-label="Buscar histórias"></label><button class="circle" data-close aria-label="Fechar busca"><i data-icon="x"></i></button></div>
+ <div class="finder-body"><div class="chips" id="suggestions"></div><div id="searchItems"></div></div>
+</dialog>
+<dialog id="detail" aria-labelledby="detailTitle"><button class="circle close" data-close aria-label="Fechar detalhes"><i data-icon="x"></i></button><div id="detailBody"></div></dialog>
+<dialog id="paywall" aria-labelledby="wallTitle" aria-describedby="wallHint">
+ <div class="wall-body">
+  <button class="circle wall-close" aria-label="Fechar oferta" data-close-wall><i data-icon="x"></i></button>
+  <div id="blockedStory"></div>
+  <h2 id="wallTitle">Descubra o que acontece a seguir</h2>
+  <p id="wallHint"></p>
+  <fieldset id="offers"><legend>Escolha o tempo de acesso</legend></fieldset>
+  <p class="payment"><i data-icon="check"></i> Pix único · sem renovação automática</p>
+ </div>
+ <div class="wall-footer"><a id="buy" class="btn primary" rel="noopener noreferrer"></a><small>Confira o valor e a entrega na Lowify antes de pagar.</small></div>
+</dialog>
+<div id="toast" role="status"></div>
+<noscript>Ative o JavaScript para carregar o catálogo e assistir às prévias.</noscript>
+</body>
+</html>
