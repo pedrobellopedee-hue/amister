@@ -1,0 +1,46 @@
+{
+  "defaultPlanId": "vitalicio",
+  "badge": "OFERTA",
+  "plans": [
+    {
+      "id": "24h",
+      "name": "Acesso 24 Horas",
+      "label": "R$ --,--",
+      "billing": "24 horas",
+      "highlight": false,
+      "checkoutUrl": "https://pay.lowify.com.br/checkout?product_id=yHtIe4",
+      "perks": [
+        "Acesso por 24 horas",
+        "Filmes e séries liberados",
+        "Dublado e legendado"
+      ]
+    },
+    {
+      "id": "mensal",
+      "name": "Acesso 1 Mês",
+      "label": "R$ --,--",
+      "billing": "1 mês",
+      "highlight": false,
+      "checkoutUrl": "https://pay.lowify.com.br/checkout?product_id=CoXY0e",
+      "perks": [
+        "30 dias de acesso completo",
+        "Filmes e séries liberados",
+        "Dublado e legendado"
+      ]
+    },
+    {
+      "id": "vitalicio",
+      "name": "Acesso Vitalício",
+      "label": "R$ --,--",
+      "billing": "pagamento único",
+      "highlight": true,
+      "checkoutUrl": "https://pay.lowify.com.br/checkout?product_id=3B6I86",
+      "perks": [
+        "Acesso para sempre",
+        "Todos os filmes e séries",
+        "Dublado e legendado",
+        "Atualizações futuras"
+      ]
+    }
+  ]
+}
